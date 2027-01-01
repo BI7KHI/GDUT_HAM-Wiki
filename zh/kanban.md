@@ -2,7 +2,7 @@
 title: 社团看板娘
 description: 无线电社看板娘「小助手」的角色设定、三视图与表情差分 GIF 下载
 published: true
-date: '2027-01-01T18:00:04.674Z'
+date: '2027-01-01T18:13:41.269Z'
 tags: []
 editor: markdown
 dateCreated: '2027-01-01T17:59:28.489Z'
@@ -12,7 +12,7 @@ dateCreated: '2027-01-01T17:59:28.489Z'
 
 > 呼叫 CQ，这里是无线电社的看板娘「小助手」！
 
-![看板娘三视图](/_files/kanban/kanban-three-view.png)
+<img src="/_files/kanban/kanban-standing.png" alt="看板娘立绘" width="360">
 
 ## 角色简介
 
@@ -24,59 +24,25 @@ dateCreated: '2027-01-01T17:59:28.489Z'
 - **性格关键词**：认真、好奇、热心、略带一点无线电社特有的梗
 - **口头禅**：收到，信号清晰；73！
 
+## 三视图
+
+<img src="/_files/kanban/kanban-three-view.png" alt="看板娘三视图" width="720">
+
 ## 表情差分
 
-下面是把表情差分原图按四宫格切分并转换成的单张 GIF，共 **24 张**，每张都裁掉了多余白边，方便直接用于群聊、页面插图或视频素材。
+共 **24 张透明背景单张 GIF**，由 6 张四宫格表情差分切分得到，按紧凑网格排列；点击图片可查看原图。
 
-### 表情包 01
-
-![表情 01-1](/_files/kanban/expressions/kanban-musume-01-1.gif)
-![表情 01-2](/_files/kanban/expressions/kanban-musume-01-2.gif)
-![表情 01-3](/_files/kanban/expressions/kanban-musume-01-3.gif)
-![表情 01-4](/_files/kanban/expressions/kanban-musume-01-4.gif)
-
-### 表情包 02
-
-![表情 02-1](/_files/kanban/expressions/kanban-musume-02-1.gif)
-![表情 02-2](/_files/kanban/expressions/kanban-musume-02-2.gif)
-![表情 02-3](/_files/kanban/expressions/kanban-musume-02-3.gif)
-![表情 02-4](/_files/kanban/expressions/kanban-musume-02-4.gif)
-
-### 表情包 03
-
-![表情 03-1](/_files/kanban/expressions/kanban-musume-03-1.gif)
-![表情 03-2](/_files/kanban/expressions/kanban-musume-03-2.gif)
-![表情 03-3](/_files/kanban/expressions/kanban-musume-03-3.gif)
-![表情 03-4](/_files/kanban/expressions/kanban-musume-03-4.gif)
-
-### 表情包 04
-
-![表情 04-1](/_files/kanban/expressions/kanban-musume-04-1.gif)
-![表情 04-2](/_files/kanban/expressions/kanban-musume-04-2.gif)
-![表情 04-3](/_files/kanban/expressions/kanban-musume-04-3.gif)
-![表情 04-4](/_files/kanban/expressions/kanban-musume-04-4.gif)
-
-### 表情包 05
-
-![表情 05-1](/_files/kanban/expressions/kanban-musume-05-1.gif)
-![表情 05-2](/_files/kanban/expressions/kanban-musume-05-2.gif)
-![表情 05-3](/_files/kanban/expressions/kanban-musume-05-3.gif)
-![表情 05-4](/_files/kanban/expressions/kanban-musume-05-4.gif)
-
-### 表情包 06
-
-![表情 06-1](/_files/kanban/expressions/kanban-musume-06-1.gif)
-![表情 06-2](/_files/kanban/expressions/kanban-musume-06-2.gif)
-![表情 06-3](/_files/kanban/expressions/kanban-musume-06-3.gif)
-![表情 06-4](/_files/kanban/expressions/kanban-musume-06-4.gif)
+| 表情 1 | 表情 2 | 表情 3 | 表情 4 |
+|---|---|---|---|
+| ![表情 01-1](/_files/kanban/expressions/kanban-musume-01-1.gif) | ![表情 01-2](/_files/kanban/expressions/kanban-musume-01-2.gif) | ![表情 01-3](/_files/kanban/expressions/kanban-musume-01-3.gif) | ![表情 01-4](/_files/kanban/expressions/kanban-musume-01-4.gif) |
+| ![表情 02-1](/_files/kanban/expressions/kanban-musume-02-1.gif) | ![表情 02-2](/_files/kanban/expressions/kanban-musume-02-2.gif) | ![表情 02-3](/_files/kanban/expressions/kanban-musume-02-3.gif) | ![表情 02-4](/_files/kanban/expressions/kanban-musume-02-4.gif) |
+| ![表情 03-1](/_files/kanban/expressions/kanban-musume-03-1.gif) | ![表情 03-2](/_files/kanban/expressions/kanban-musume-03-2.gif) | ![表情 03-3](/_files/kanban/expressions/kanban-musume-03-3.gif) | ![表情 03-4](/_files/kanban/expressions/kanban-musume-03-4.gif) |
+| ![表情 04-1](/_files/kanban/expressions/kanban-musume-04-1.gif) | ![表情 04-2](/_files/kanban/expressions/kanban-musume-04-2.gif) | ![表情 04-3](/_files/kanban/expressions/kanban-musume-04-3.gif) | ![表情 04-4](/_files/kanban/expressions/kanban-musume-04-4.gif) |
+| ![表情 05-1](/_files/kanban/expressions/kanban-musume-05-1.gif) | ![表情 05-2](/_files/kanban/expressions/kanban-musume-05-2.gif) | ![表情 05-3](/_files/kanban/expressions/kanban-musume-05-3.gif) | ![表情 05-4](/_files/kanban/expressions/kanban-musume-05-4.gif) |
+| ![表情 06-1](/_files/kanban/expressions/kanban-musume-06-1.gif) | ![表情 06-2](/_files/kanban/expressions/kanban-musume-06-2.gif) | ![表情 06-3](/_files/kanban/expressions/kanban-musume-06-3.gif) | ![表情 06-4](/_files/kanban/expressions/kanban-musume-06-4.gif) |
 
 ## 打包下载
 
-- [下载表情差分单张 GIF 包（含三视图与 24 张 GIF）](/_files/kanban/kanban-musume-gifs.zip)
-
-## 使用与维护
-
+- [下载表情差分单张 GIF 包（含透明 GIF、三视图与立绘）](/_files/kanban/kanban-musume-gifs.zip)
 - [看板娘使用指南](/zh/kanban/guide)
-- 看板娘账号：**无线电社小助手【AI】**，头像使用右下角（原图左下角）认真记录的表情裁切。
-- 图片素材来自社团提供的设定图；如需更新表情包，请先替换 `/_files/kanban/expressions/` 下的 GIF，再更新本页。
 
